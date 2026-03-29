@@ -28,7 +28,7 @@ const search=function(){
     <div>
         <h1>文章</h1>
         <button>编辑文章</button>
-        <button>删除文章</button>
+       
       
     </div>
 </template>
